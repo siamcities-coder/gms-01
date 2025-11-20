@@ -1,0 +1,6 @@
+# Thai translations placeholder
+msgid "Dashboard"
+msgstr "แดชบอร์ด"
+
+msgid "Users"
+msgstr "ผู้ใช้"

@@ -1,0 +1,6 @@
+# English translations placeholder
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Users"
+msgstr "Users"
